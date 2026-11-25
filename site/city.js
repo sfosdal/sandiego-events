@@ -87,7 +87,7 @@
       cssVar: '--v-petco',
       color: '#ea8686',
       url: 'https://www.mlb.com/padres/schedule',
-      icon: 'marks/venues/mlb.com.png',
+      icon: 'marks/venues/padres.png',
       tm: { id: 'KovZpa4cFe', match: 'petco park', fallbackUrl: 'https://www.mlb.com/padres/schedule', exclude: /parking|tour/i },
       alias: /petco park/i,
     },
