@@ -4713,6 +4713,230 @@
    "time": "21:00",
    "url": "https://wl.seetickets.us/event/djs-robin-roth-7th-stranger-vaughn-avakian/709307?afflky=Casbah",
    "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-11-27",
+   "time": "13:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-27",
+   "time": "13:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Chris James & Patrick Rynn",
+   "date": "2026-11-27",
+   "time": "17:00",
+   "url": "https://www.humphreysbackstagelive.com/event/blue-four-2/2026-11-27/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-11-27",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-27",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "April and The Funk Junkies Happy Hour - April’s Birthday Bash",
+   "date": "2026-11-27",
+   "time": "17:30:00",
+   "url": "https://www.ticketweb.com/event/april-and-the-funk-junkies-belly-up-tickets/14993293",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:09.531Z",
+    "from": 12.8
+   }
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Lorenzana VS Ellis",
+   "date": "2026-11-27",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/lorenzana-vs-ellis-temecula-california-11-27-2026/event/0A00654F4B4327F9",
+   "type": "sports"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Hippie Death Cult, Monarch",
+   "date": "2026-11-27",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6abacaf0330c700001188a33",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "Dustin Nickerson",
+   "date": "2026-11-27",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/dustin-nickerson-san-diego-california-11-27-2026/event/0A006462D30983C6",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T00:45:44.158Z",
+    "from": 185.25
+   }
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Wild Child - Doors Tribute",
+   "date": "2026-11-27",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/wild-child-doors-tribute-san-diego-california-11-27-2026/event/0A00652377173ECD",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T00:46:04.235Z",
+    "from": 30
+   }
+  },
+  {
+   "venue": "The Observatory North Park",
+   "title": "The Greyboy Allstars w/ DJ Greyboy",
+   "date": "2026-11-27",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-greyboy-allstars-w-dj-greyboy-san-diego-california-11-27-2026/event/0B0064F9EFE958BF",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T00:46:24.243Z",
+    "from": 49.7
+   }
+  },
+  {
+   "venue": "The Magnolia",
+   "title": "Dweezil Zappa DZ20: Like Father, Like Son",
+   "date": "2026-11-27",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/dweezil-zappa-dz20-like-father-like-el-cajon-california-11-27-2026/event/0B0064BC9C794C99",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T00:46:44.494Z",
+    "from": 58.43
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Don Barnhart",
+   "date": "2026-11-27",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/don-barnhart-temecula-california-11-27-2026/event/0A0065299DD27484",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 74,
+    "resale": 0,
+    "checked": "2026-11-23T00:46:47.892Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Wildside",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://www.humphreysbackstagelive.com/event/wildside-43/2026-11-27/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Arena",
+   "title": "Cristian Castro",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://pechangaarenasd.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Casbah",
+   "title": "Eyeliner, DJ Saul Q",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://wl.seetickets.us/event/eyeliner-dj-saul-q/706518?afflky=Casbah",
+   "type": "concert"
+  },
+  {
+   "venue": "Voodoo Room",
+   "title": "Broadway Rave (18+ w/ID)",
+   "date": "2026-11-27",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/broadway-rave-18-wid-san-diego-california-11-27-2026/event/0A00651F89DB6FC2",
+   "type": "concert",
+   "tickets": {
+    "box": 98,
+    "resale": 0,
+    "checked": "2026-11-23T00:46:52.488Z",
+    "from": 18.4
+   }
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Saved By The 90s, Totally 80's Band",
+   "date": "2026-11-27",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/saved-by-the-90s-totally-belly-up-tickets/14236984",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:11.446Z",
+    "from": 29.55
+   }
+  },
+  {
+   "venue": "Music Box",
+   "title": "How The Grouch Stole Christmas Tour - The Grouch & Eligh ft. Amp Live w/ Special Guests Brother Ali and Lyrics Born",
+   "date": "2026-11-27",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/how-the-grouch-stole-christmas-music-box-tickets/14296694",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:13.218Z",
+    "from": 44.3
+   }
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Don Barnhart",
+   "date": "2026-11-27",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/don-barnhart-temecula-california-11-27-2026/event/0A0065299DD5748B",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 90,
+    "resale": 0,
+    "checked": "2026-11-23T00:46:55.711Z",
+    "from": 25
+   }
   }
  ]
 }
