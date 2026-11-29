@@ -4937,6 +4937,225 @@
     "checked": "2026-11-23T00:46:55.711Z",
     "from": 25
    }
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Operation Retro",
+   "date": "2026-11-28",
+   "time": "17:00",
+   "url": "https://www.humphreysbackstagelive.com/event/operation-retro/2026-11-28/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-11-28",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-28",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "SOMA",
+   "title": "Saosin: 20 Years of Self-Titled",
+   "date": "2026-11-28",
+   "time": "18:00",
+   "url": "https://www.somasandiego.com/event/saosin-20-years-of-self-titled/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Magnolia",
+   "title": "Demetri Martin: Standup Comedy for Christmas",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/demetri-martin-standup-comedy-for-christmas-el-cajon-california-11-28-2026/event/0B00652992D02EC3",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T00:58:52.047Z",
+    "from": 63.2
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Pechanga Arena",
+   "title": "Acordeones Y Corridos",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://pechangaarenasd.com/"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Testify - Rage Against the Machine Tribute",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/testify-rage-against-the-machine-tribute-san-diego-california-11-28-2026/event/0A00652A7B083990",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T00:59:12.077Z",
+    "from": 27.5
+   }
+  },
+  {
+   "venue": "Voodoo Room",
+   "title": "Bo Napoleon & Pau Hana",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/bo-napoleon-pau-hana-san-diego-california-11-28-2026/event/0A0065140291FCE2",
+   "type": "concert",
+   "tickets": {
+    "box": 97,
+    "resale": 0,
+    "checked": "2026-11-23T00:59:15.528Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "The Observatory North Park",
+   "title": "Agent Orange",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/agent-orange-san-diego-california-11-28-2026/event/0B0064EDAB1F3F32",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T00:59:35.655Z",
+    "from": 27.25
+   }
+  },
+  {
+   "venue": "SOMA",
+   "title": "Saosin w/ Silent Planet",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "http://www.somasandiego.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Don Barnhart",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/don-barnhart-temecula-california-11-28-2026/event/0A0065299DD77498",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 76,
+    "resale": 0,
+    "checked": "2026-11-23T00:59:38.498Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "Jacobs Music Center",
+   "title": "Miles Davis' Milestones",
+   "date": "2026-11-28",
+   "time": "19:30",
+   "url": "https://www.sandiegosymphony.org/performances/miles-davis-milestones-jazz/",
+   "type": "arts"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Deap Vally - Celebrating 10 Years of Femejism",
+   "date": "2026-11-28",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6a612092b3ccc4000123f14d",
+   "end": "23:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "Big Bad Voodoo Daddy's Wild and Swingin' Holiday Party",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/big-bad-voodoo-daddys-wild-and-san-diego-california-11-28-2026/event/0A00644A746A26E5",
+   "type": "concert"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Detroit Underground",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://www.humphreysbackstagelive.com/event/detroit-underground-39/2026-11-28/",
+   "type": "arts"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "B-Side Players, Elijah Emanuel",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/b-side-players-elijah-emanuel-belly-up-tickets/14219064",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:30.832Z",
+    "from": 32.55
+   }
+  },
+  {
+   "venue": "Music Box",
+   "title": "Amtrac - Dream Live Tour w/ Boys Don't Disco",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/amtrac-dream-live-music-box-tickets/15032493",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:32.820Z",
+    "from": 32.55
+   }
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Don Barnhart",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/don-barnhart-temecula-california-11-28-2026/event/0A0065299DDC74A0",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 90,
+    "resale": 0,
+    "checked": "2026-11-23T01:00:02.301Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "Devotional - Depeche Mode Tribute (21 and Over)",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.casbahmusic.com/",
+   "type": "concert"
   }
  ]
 }
