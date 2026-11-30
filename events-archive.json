@@ -5156,6 +5156,94 @@
    "time": "21:00:00",
    "url": "https://www.casbahmusic.com/",
    "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-29",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-11-29",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-11-29",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-11-29",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Still Thankful Jazz Festival",
+   "date": "2026-11-29",
+   "time": "18:00",
+   "url": "https://www.humphreysbackstagelive.com/event/still-thankful-jazz-festival/",
+   "type": "concert"
+  },
+  {
+   "venue": "SOMA",
+   "title": "Surely Tempo",
+   "date": "2026-11-29",
+   "time": "18:00",
+   "url": "https://www.somasandiego.com/event/surely-tempo/",
+   "type": "concert"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Spanish Love Songs: The Cost of Living Tour",
+   "date": "2026-11-29",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6aa02e9670d5de00014f92fa",
+   "end": "23:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "The Carpenters Songbook: At Christmas",
+   "date": "2026-11-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-carpenters-songbook-at-christmas-san-diego-california-11-29-2026/event/0A0064DA8DAC4F63",
+   "type": "concert"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Blind Boys of Alabama - Christmas Show featuring special guest Shemekia Copeland",
+   "date": "2026-11-29",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/blind-boys-of-alabama-belly-up-tickets/14219674",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:50.530Z",
+    "from": 66.55
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "Dwarves, Big Attitude, Drunkin Punkin Idiots",
+   "date": "2026-11-29",
+   "time": "20:00",
+   "url": "https://wl.seetickets.us/event/dwarves-big-attitude-drunkin-punkin-idiots/706678?afflky=Casbah",
+   "type": "concert"
   }
  ]
 }
