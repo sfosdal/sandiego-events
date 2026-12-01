@@ -5244,6 +5244,42 @@
    "time": "20:00",
    "url": "https://wl.seetickets.us/event/dwarves-big-attitude-drunkin-punkin-idiots/706678?afflky=Casbah",
    "type": "concert"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "The James Hunter Six - Off the Fence Tour w/ Dove",
+   "date": "2026-11-30",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/the-james-hunter-six-belly-up-tickets/14304484",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-30T00:08:04.132Z",
+    "from": 41.3
+   }
+  },
+  {
+   "venue": "Viejas Arena",
+   "title": "Jonas Brothers: The Burning Up Tour All Over Again",
+   "date": "2026-11-30",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/jonas-brothers-the-burning-up-tour-san-diego-california-11-30-2026/event/0A00650D864B747A",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-30T01:00:37.637Z",
+    "from": 103.9
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "Fancy Faces, Desire 4, Julia Bhatt",
+   "date": "2026-11-30",
+   "time": "20:30",
+   "url": "https://wl.seetickets.us/event/fancy-faces-desire-4-julia-bhatt/709260?afflky=Casbah",
+   "type": "concert"
   }
  ]
 }
