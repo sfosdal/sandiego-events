@@ -5280,6 +5280,49 @@
    "time": "20:30",
    "url": "https://wl.seetickets.us/event/fancy-faces-desire-4-julia-bhatt/709260?afflky=Casbah",
    "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "Westside Boogie",
+   "date": "2026-12-01",
+   "time": "",
+   "url": "https://musicboxsd.com/event/14360244/westside-boogie-von-dreaam-max-vizion-a1-beanz/",
+   "type": "concert"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Doc Hammer, Once Loved, The Brothers Grim",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ad791c2a2607000010d05b6",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "The Residents - Eskimo Live w/ Rushadicus",
+   "date": "2026-12-01",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-residents-eskimo-belly-up-tickets/14256704",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-23T19:31:53.657Z"
   }
  ]
 }
