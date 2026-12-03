@@ -5323,6 +5323,88 @@
    "type": "concert",
    "status": "cancelled",
    "statusSince": "2026-10-23T19:31:53.657Z"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Stellita",
+   "date": "2026-12-02",
+   "time": "18:00",
+   "url": "https://www.humphreysbackstagelive.com/event/stellita-26-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-02",
+   "time": "19:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-02",
+   "time": "19:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Voodoo Room",
+   "title": "Babe Haven  w/ Special Guests  Spaced and Scarlet Demore",
+   "date": "2026-12-02",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/babe-haven-w-special-guests-spaced-san-diego-california-12-02-2026/event/0A0064CB1F5CDCC7",
+   "type": "concert",
+   "tickets": {
+    "box": 139,
+    "resale": 0,
+    "checked": "2026-12-02T00:32:22.484Z",
+    "from": 10
+   }
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Squirrel Nut Zippers - Christmas Caravan 2026",
+   "date": "2026-12-02",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/squirrel-nut-zippers-belly-up-tickets/14203904",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-01T23:54:10.199Z",
+    "from": 55.55
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "Mini Trees, Just Penelope",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://wl.seetickets.us/event/mini-trees-just-penelope/703468?afflky=Casbah",
+   "type": "concert"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "Formidable! Aznavour - A Spectacular Musical Celebration Of Charles Az",
+   "date": "2026-12-02",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/formidable-aznavour-a-spectacular-musical-celebration-san-diego-california-12-02-2026/event/0A0064B4F915E125",
+   "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "Avello",
+   "date": "2026-12-02",
+   "time": "20:15:00",
+   "url": "https://www.ticketweb.com/event/avello-music-box-tickets/14381114",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-01T23:54:11.951Z"
+   },
+   "soldOut": true
   }
  ]
 }
