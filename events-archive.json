@@ -5405,6 +5405,104 @@
     "checked": "2026-12-01T23:54:11.951Z"
    },
    "soldOut": true
+  },
+  {
+   "venue": "Music Box",
+   "title": "Ripe",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://musicboxsd.com/event/14283964/ripe-play-the-game-fall-tour-2026-w-porcelain/",
+   "type": "concert"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Rare Form",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "url": "https://www.humphreysbackstagelive.com/event/rare-form/",
+   "type": "concert"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Kumo 99 - Cali ‘26",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ab164e1692a6a0001f54378",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Magnolia",
+   "title": "Alicia Villarreal - Bendita Locura Tour 2026",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/alicia-villarreal-bendita-locura-tour-2026-el-cajon-california-12-03-2026/event/0B0064CB972F2514",
+   "type": "concert"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "Mariachi Sol De Mexico Presents: Jose Hernandez Merry-Achi Christmas!",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/mariachi-sol-de-mexico-presents-jose-san-diego-california-12-03-2026/event/0A00647194DA8140",
+   "type": "concert"
+  },
+  {
+   "venue": "SOMA",
+   "title": "Alison's Halo",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/alisons-halo-san-diego-california-12-03-2026/event/0A00652BD780D72B",
+   "type": "concert"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Glen Phillips (of Toad the Wet Sprocket) with special guest Matt the Electrician",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/glen-phillips-of-toad-the-belly-up-tickets/14300114",
+   "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "Ripe - Play the Game Fall Tour 2026 w/ Porcelain",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/ripe-play-the-music-box-tickets/14283964",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Eric Blake",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/eric-blake-temecula-california-12-03-2026/event/0A00652BE0E3E341",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Casbah",
+   "title": "Drag the River, Ypsitucky",
+   "date": "2026-12-03",
+   "time": "20:30",
+   "url": "https://wl.seetickets.us/event/drag-the-river-ypsitucky/693584?afflky=Casbah",
+   "type": "concert"
+  },
+  {
+   "venue": "Casbah",
+   "title": "Drag the River - 21+",
+   "date": "2026-12-03",
+   "time": "20:30:00",
+   "url": "https://www.casbahmusic.com/",
+   "type": "concert"
   }
  ]
 }
