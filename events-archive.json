@@ -5511,6 +5511,143 @@
    "time": "20:30:00",
    "url": "https://www.casbahmusic.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-04",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-04-2026/event/0A006529A2E67B72"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "The Remedy",
+   "date": "2026-12-04",
+   "time": "17:00",
+   "url": "https://www.humphreysbackstagelive.com/event/the-remedy/2026-12-04/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Observatory North Park",
+   "title": "Spike and the Gimme Gimmes",
+   "date": "2026-12-04",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/spike-and-the-gimme-gimmes-san-diego-california-12-04-2026/event/0B00652FD9607FA1",
+   "type": "concert"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "The Kinison, UGHH, Stalemate",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6a888e9d185f1b0001d4dbe1",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Arena",
+   "title": "San Diego Gulls vs. Tucson Roadrunners",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.pechangaarenasd.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "SOMA",
+   "title": "Bleeding Through",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/bleeding-through-san-diego-california-12-04-2026/event/0A0065380FA1A56A",
+   "type": "concert"
+  },
+  {
+   "venue": "The Magnolia",
+   "title": "Scott Bradlee's Postmodern Jukebox - The Future Is Vintage World Tour",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/scott-bradlees-postmodern-jukebox-the-future-el-cajon-california-12-04-2026/event/0B0064A4E18A9CFA",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Eric Blake",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/eric-blake-temecula-california-12-04-2026/event/0A00652BE0E6E346",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Voodoo Room",
+   "title": "Couch Dog",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/couch-dog-san-diego-california-12-04-2026/event/0A00653763AA2D00",
+   "type": "concert",
+   "tickets": {
+    "box": 140,
+    "resale": 0,
+    "checked": "2026-12-03T20:46:58.214Z",
+    "from": 10
+   }
+  },
+  {
+   "venue": "Jacobs Music Center",
+   "title": "Youthful Visions: Carreño, Prokofiev & Sibelius",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://www.sandiegosymphony.org/performances/youthful-visions/",
+   "type": "arts"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "The Hip Hop Nutcracker (Touring)",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-hip-hop-nutcracker-touring-san-diego-california-12-04-2026/event/0A006512E63D63BE",
+   "type": "arts"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Rising Star",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.humphreysbackstagelive.com/event/rising-star-35/2026-12-04/",
+   "type": "arts"
+  },
+  {
+   "venue": "Casbah",
+   "title": "Scott Russo, Last Call, Sim Williams & Sound Division",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://wl.seetickets.us/event/scott-russo-last-call-sim-williams-and-sound-division/710228?afflky=Casbah",
+   "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "Emancipator - Chrysalis Tour w/ Shrimpnose & Lapa",
+   "date": "2026-12-04",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/emancipator-chrysalis-tour-music-box-tickets/14275804",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Eric Blake",
+   "date": "2026-12-04",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/eric-blake-temecula-california-12-04-2026/event/0A00652BE0E9E34C",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Love In The Club (18+ w/ ID)",
+   "date": "2026-12-04",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/love-in-the-club-18-w-san-diego-california-12-04-2026/event/0A0065507D7C3DB7",
+   "age21": true,
+   "type": "concert"
   }
  ]
 }
