@@ -5656,6 +5656,245 @@
    "url": "https://www.ticketmaster.com/love-in-the-club-18-w-san-diego-california-12-04-2026/event/0A0065507D7C3DB7",
    "age21": true,
    "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "Will Ferrell’s Holiday Jam",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://musicboxsd.com/event/14323224/will-ferrell-s-holiday-jam/",
+   "type": "concert"
+  },
+  {
+   "venue": "Viejas Arena",
+   "title": "San Diego State Aztecs Mens Basketball vs. UNLV Runnin' Rebels Mens Basketball",
+   "date": "2026-12-05",
+   "time": "13:30:00",
+   "url": "https://www.ticketmaster.com/san-diego-state-aztecs-mens-basketball-san-diego-california-12-05-2026/event/0A00654CC5007BDA",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "USA Net"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:05:48.179Z",
+    "from": 21
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "The Hip Hop Nutcracker (Touring)",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/the-hip-hop-nutcracker-touring-san-diego-california-12-05-2026/event/0A006512E64863D6",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-05",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-05-2026/event/0A006529A2E97B75",
+   "tickets": {
+    "box": 12679,
+    "resale": 0,
+    "checked": "2026-12-02T01:06:11.480Z",
+    "from": 20.25
+   }
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Brian Jones Rock’n’ Roll Revival",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "url": "https://www.humphreysbackstagelive.com/event/brian-jones/2026-12-05/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-05",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-05",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Pechanga Arena",
+   "title": "San Diego Gulls vs. Tucson Roadrunners",
+   "date": "2026-12-05",
+   "time": "18:00:00",
+   "url": "https://www.pechangaarenasd.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Weatherbox, Townies, WEAREOKAY, Collars",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6aba90292b92010001e2cfe1",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "SOMA",
+   "title": "Eslabon Armado",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://www.somasandiego.com/event/eslabon-armado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Eric Blake",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/eric-blake-temecula-california-12-05-2026/event/0A00652BE0ECE34F",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 35,
+    "resale": 0,
+    "checked": "2026-12-02T01:06:13.471Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "Jacobs Music Center",
+   "title": "Youthful Visions: Carreño, Prokofiev & Sibelius",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://www.sandiegosymphony.org/performances/youthful-visions/",
+   "type": "arts"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "The Hip Hop Nutcracker (Touring)",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-hip-hop-nutcracker-touring-san-diego-california-12-05-2026/event/0A006512E64263C9",
+   "type": "arts"
+  },
+  {
+   "venue": "The Observatory North Park",
+   "title": "Punchis Presents: ¿Eres Emo?",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/punchis-presents-eres-emo-san-diego-california-12-05-2026/event/0B00653090DEA64A",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 1073,
+    "resale": 0,
+    "checked": "2026-12-02T01:06:36.414Z",
+    "from": 17
+   }
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Come Together (Beatles Tribute)",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://www.humphreysbackstagelive.com/event/come-together-beatles-tribute-3/2026-12-05/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cal Coast Open Air Theatre",
+   "title": "Pedro Fernández - Ave Fénix Two'r",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/pedro-fernandez-ave-fenix-twor-san-diego-california-12-05-2026/event/0A006505AB55AEB5",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-01T21:01:18.115Z"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "The Sleepwalkers",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-sleepwalkers-belly-up-tickets/15091833",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T01:43:06.958Z",
+    "from": 14.8
+   }
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Poncho Sanchez, The Sleepwalkers",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/poncho-sanchez-the-sleepwalkers-belly-up-tickets/14993023",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-05T01:10:38.117Z",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T00:17:31.209Z",
+    "from": 49.8
+   }
+  },
+  {
+   "venue": "SOMA",
+   "title": "Eslabon Armado ??? Amor Nocturno",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.somasandiego.com/events/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Nguoi Ke Chuyen Tinh",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/nguoi-ke-chuyen-tinh-temecula-california-12-05-2026/event/0A00655290FE3577",
+   "type": "concert"
+  },
+  {
+   "venue": "Casbah",
+   "title": "Deadbolt (21 and Over)",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.casbahmusic.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Eric Blake",
+   "date": "2026-12-05",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/eric-blake-temecula-california-12-05-2026/event/0A00652BE0EEE353",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 61,
+    "resale": 0,
+    "checked": "2026-12-02T01:07:19.271Z",
+    "from": 25
+   }
   }
  ]
 }
