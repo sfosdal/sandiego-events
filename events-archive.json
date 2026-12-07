@@ -5895,6 +5895,164 @@
     "checked": "2026-12-02T01:07:19.271Z",
     "from": 25
    }
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "The Hip Hop Nutcracker (Touring)",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/the-hip-hop-nutcracker-touring-san-diego-california-12-06-2026/event/0A006512E65363EF",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:22:16.395Z",
+    "from": 81.09
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-06",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-06-2026/event/0A006529A2EC7B88",
+   "tickets": {
+    "box": 9127,
+    "resale": 0,
+    "checked": "2026-12-02T01:22:18.161Z",
+    "from": 20.25
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "The Beat Farmers (21 and Over)",
+   "date": "2026-12-06",
+   "time": "16:00:00",
+   "url": "https://www.casbahmusic.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-06",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-06",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Dennis Jones with special guest King Taylor Project",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "url": "https://www.humphreysbackstagelive.com/event/dennis-jones/2026-12-06/",
+   "type": "concert"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "The Hip Hop Nutcracker (Touring)",
+   "date": "2026-12-06",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/the-hip-hop-nutcracker-touring-san-diego-california-12-06-2026/event/0A006512E64D63E1",
+   "type": "arts"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Starsign, Pocket Change",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6b0b274a4270ee00016604a9",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Voodoo Room",
+   "title": "Chrissy Chlapecka",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/chrissy-chlapecka-san-diego-california-12-06-2026/event/0A0064E181DE430A",
+   "type": "concert",
+   "tickets": {
+    "box": 109,
+    "resale": 0,
+    "checked": "2026-12-02T01:22:40.665Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "The Observatory North Park",
+   "title": "The Pineapple Thief",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-pineapple-thief-san-diego-california-12-06-2026/event/0B006488BD7F4B3B",
+   "type": "concert"
+  },
+  {
+   "venue": "SOMA",
+   "title": "Des Rocs",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/des-rocs-san-diego-california-12-06-2026/event/0A0065462C06CEBA",
+   "type": "concert",
+   "tickets": {
+    "box": 349,
+    "resale": 1,
+    "checked": "2026-12-02T01:23:03.518Z",
+    "from": 27.5
+   }
+  },
+  {
+   "venue": "Music Box",
+   "title": "Anuhea - All Is Bright Tour Feat. Ana Vee",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/anuhea-all-is-music-box-tickets/14359604",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-06T00:07:44.696Z",
+    "from": 44.3
+   }
+  },
+  {
+   "venue": "Cal Coast Open Air Theatre",
+   "title": "Victoria Monét: Frequency Of Love Tour",
+   "date": "2026-12-06",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/victoria-monet-frequency-of-love-tour-san-diego-california-12-06-2026/event/0A006523FC003D7C",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:23:23.723Z",
+    "from": 33.39
+   },
+   "soldOut": true
   }
  ]
 }
