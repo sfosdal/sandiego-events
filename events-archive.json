@@ -6053,6 +6053,61 @@
     "from": 33.39
    },
    "soldOut": true
+  },
+  {
+   "venue": "Music Box",
+   "title": "Private Event",
+   "date": "2026-12-07",
+   "time": "",
+   "url": "https://musicboxsd.com/event/14368984/closed-for-private-event/",
+   "type": "concert"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Randi Driscoll’s Jingle Jam",
+   "date": "2026-12-07",
+   "time": "18:00",
+   "url": "https://www.humphreysbackstagelive.com/event/randi-driscol/",
+   "type": "concert"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Mark Guiliana Beat Music, Harley Magsino Trio",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6a591f6bd9f6f70001779ba6",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "Laurel & Hardy Triple Feature with Russ Peck",
+   "date": "2026-12-07",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/laurel-hardy-triple-feature-with-russ-san-diego-california-12-07-2026/event/0A00646CAE9E4ADF",
+   "type": "arts"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Mack Geiger - When It’s Pouring 2026 Tour w/ Colton Dawson",
+   "date": "2026-12-07",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/mack-geiger-when-belly-up-tickets/15018693",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-07T00:56:30.168Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Casbah",
+   "title": "Hot Coals Only, The Silver Mean, Vermin Class",
+   "date": "2026-12-07",
+   "time": "20:30",
+   "url": "https://wl.seetickets.us/event/hot-coals-only-the-silver-mean-vermin-class/708068?afflky=Casbah",
+   "type": "concert"
   }
  ]
 }
