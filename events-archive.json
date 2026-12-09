@@ -6108,6 +6108,111 @@
    "time": "20:30",
    "url": "https://wl.seetickets.us/event/hot-coals-only-the-silver-mean-vermin-class/708068?afflky=Casbah",
    "type": "concert"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-08",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-08-2026/event/0A006529A2F07B8C",
+   "tickets": {
+    "box": 11397,
+    "resale": 0,
+    "checked": "2026-12-07T23:38:25.364Z",
+    "from": 18
+   }
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Sand Dollar Foundation Annual Gala with music by Assisted Living",
+   "date": "2026-12-08",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/sand-dollar-foundation-annual-gala-belly-up-tickets/14409384"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Caspia, small talk., Just Let Me Go, Year Of The Dead Bird",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ad7934e3dafd6000191aacb",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Voodoo Room",
+   "title": "Graham Hunt x 9Million",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/graham-hunt-x-9million-san-diego-california-12-08-2026/event/0A00650DB75DEA56",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-02T21:02:29.762Z",
+   "tickets": {
+    "box": 246,
+    "resale": 0,
+    "checked": "2026-11-27T23:02:02.251Z",
+    "from": 10
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "Moon Panda, moondaddy",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "url": "https://wl.seetickets.us/event/moon-panda-moondaddy/702304?afflky=Casbah",
+   "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "The Womack Sisters, The Emkays",
+   "date": "2026-12-08",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-womack-sisters-the-emkays-music-box-tickets/14280444",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-07T00:56:37.773Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Sound",
+   "title": "Young the Giant - Presented by Alt 94.9's December to Remember",
+   "date": "2026-12-08",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/young-the-giant-the-sound-tickets/14339864",
+   "type": "concert"
+  },
+  {
+   "venue": "The Sound",
+   "title": "Young the Giant - pres by Alt 94.9's December 2 Remember w/ Moondough",
+   "date": "2026-12-08",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/young-the-giant-pres-by-alt-del-mar-california-12-08-2026/event/0A006539D271A34D",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-07T23:38:54.980Z",
+    "from": 62.1
+   }
   }
  ]
 }
