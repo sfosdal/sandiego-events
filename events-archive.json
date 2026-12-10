@@ -6213,6 +6213,128 @@
     "checked": "2026-12-07T23:38:54.980Z",
     "from": 62.1
    }
+  },
+  {
+   "venue": "Music Box",
+   "title": "Labiahead",
+   "date": "2026-12-09",
+   "time": "",
+   "url": "https://musicboxsd.com/event/14316954/labiahead/",
+   "type": "concert"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-09",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-09-2026/event/0A006529A2F37B92",
+   "tickets": {
+    "box": 11455,
+    "resale": 0,
+    "checked": "2026-12-09T02:41:50.768Z",
+    "from": 18
+   }
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Pilates Pop-Up at Holiday Wonderland with JETSET Pilates",
+   "date": "2026-12-09",
+   "time": "16:30:00",
+   "url": "https://www.ticketmaster.com/holiday-pilates-popup-at-holiday-wonderland-san-diego-california-12-09-2026/event/0A00657EE45D9FE0",
+   "tickets": {
+    "box": 100,
+    "resale": 0,
+    "checked": "2026-12-07T23:17:15.976Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Leeann Atherton",
+   "date": "2026-12-09",
+   "time": "18:00",
+   "url": "https://www.humphreysbackstagelive.com/event/leeann-atherton/",
+   "type": "concert"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Sleepwalk, Sledges, Yearn",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6aa0482b243edc00019e5e5a",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Arena",
+   "title": "San Diego Gulls vs. Calgary Wranglers",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.pechangaarenasd.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Voodoo Room",
+   "title": "the olllam",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-olllam-san-diego-california-12-09-2026/event/0A00650612678BB0",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-03T21:01:22.506Z",
+   "tickets": {
+    "box": 125,
+    "resale": 0,
+    "checked": "2026-12-02T20:59:00.680Z",
+    "from": 13.5
+   }
+  },
+  {
+   "venue": "The Sound",
+   "title": "Cannons - Presented by Alt 94.9's December to Remember",
+   "date": "2026-12-09",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/cannons-presented-by-the-sound-tickets/14339904",
+   "type": "concert"
+  },
+  {
+   "venue": "The Sound",
+   "title": "Cannons - presented by Alt 94.9's December 2 Remember",
+   "date": "2026-12-09",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/cannons-presented-by-alt-949s-december-del-mar-california-12-09-2026/event/0A006539A15FEB12",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T02:42:20.628Z",
+    "from": 202.28
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Casbah",
+   "title": "Ruby Haunt (21 and Over)",
+   "date": "2026-12-09",
+   "time": "20:30:00",
+   "url": "https://www.casbahmusic.com/",
+   "type": "concert"
   }
  ]
 }
