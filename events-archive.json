@@ -6335,6 +6335,154 @@
    "time": "20:30:00",
    "url": "https://www.casbahmusic.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "Private Event",
+   "date": "2026-12-10",
+   "time": "",
+   "url": "https://musicboxsd.com/event/15046753/closed-for-private-event/",
+   "type": "concert"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-10",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-10-2026/event/0A006529A2F67B99",
+   "tickets": {
+    "box": 13006,
+    "resale": 0,
+    "checked": "2026-12-09T02:48:42.207Z",
+    "from": 22.5
+   }
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Blue Healers",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "url": "https://www.humphreysbackstagelive.com/event/blue-healers/2026-12-10/",
+   "type": "concert"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Fat, Evil Children w/ Cut Loose",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ac6a823ede6160001a97d78",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "Derrick Stroup: Running Hot Tour",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/derrick-stroup-running-hot-tour-san-diego-california-12-10-2026/event/0A006463BFAD7235",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-07T23:57:47.986Z",
+    "from": 102.05
+   }
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Voodoo Room",
+   "title": "Keenan TreVon",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/keenan-trevon-san-diego-california-12-10-2026/event/0A006536A11C9024",
+   "type": "concert",
+   "tickets": {
+    "box": 203,
+    "resale": 0,
+    "checked": "2026-12-09T02:49:05.071Z",
+    "from": 9.5
+   }
+  },
+  {
+   "venue": "The Magnolia",
+   "title": "David Bisbal - Tour Eternos 2026",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/david-bisbal-tour-eternos-2026-el-cajon-california-12-10-2026/event/0B0064BC9AD14B42",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T02:49:25.239Z",
+    "from": 69.17
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Jo Koy: Koy Meets World Tour",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/jo-koy-koy-meets-world-tour-san-diego-california-12-10-2026/event/0A00653CD2B7D08E",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:57:40.315Z",
+    "from": 187.6
+   }
+  },
+  {
+   "venue": "Belly Up",
+   "title": "JD McPherson - Socks: A Rock N’ Roll Christmas Tour w/ Melissa Carper",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/jd-mcpherson-socks-belly-up-tickets/14300424",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:08:44.940Z",
+    "from": 38.3
+   }
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Randy Lubas",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/randy-lubas-temecula-california-12-10-2026/event/0A00652BE40FE798",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 93,
+    "resale": 0,
+    "checked": "2026-12-09T02:49:47.590Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "Buck Meek",
+   "date": "2026-12-10",
+   "time": "20:30:00",
+   "url": "https://www.casbahmusic.com/",
+   "type": "concert"
   }
  ]
 }
