@@ -6483,6 +6483,260 @@
    "time": "20:30:00",
    "url": "https://www.casbahmusic.com/",
    "type": "concert"
+  },
+  {
+   "venue": "The Sound",
+   "title": "The String Cheese Incident: Just Keep Spinning Tour - 2-Day Ticket",
+   "date": "2026-12-11",
+   "time": "",
+   "url": "https://www.ticketmaster.com/the-string-cheese-incident-just-keep-del-mar-california-12-11-2026/event/0A00650A87745DDA",
+   "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "Klub Nocturno",
+   "date": "2026-12-11",
+   "time": "",
+   "url": "https://musicboxsd.com/event/14454474/klub-nocturno-presents-nightmare-before-xmas/",
+   "type": "concert"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-11",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-11-2026/event/0A006529A2F97B9C",
+   "tickets": {
+    "box": 12616,
+    "resale": 0,
+    "checked": "2026-12-10T00:39:46.735Z",
+    "from": 20.25
+   }
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Billy Watson",
+   "date": "2026-12-11",
+   "time": "17:00",
+   "url": "https://www.humphreysbackstagelive.com/event/billy-watson-21/2026-12-11/",
+   "type": "concert"
+  },
+  {
+   "venue": "Quartyard",
+   "title": "The Happy Return, The Grinns, Jettee",
+   "date": "2026-12-11",
+   "time": "17:30",
+   "url": "https://dice.fm/event/6acd53790a3d6400019f1f8b",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Atomic Groove's A Very Merry Groovemas Happy Hour",
+   "date": "2026-12-11",
+   "time": "17:30:00",
+   "url": "https://www.ticketweb.com/event/atomic-grooves-a-very-merry-belly-up-tickets/14328174",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:08:59.919Z",
+    "from": 17.8
+   }
+  },
+  {
+   "venue": "The Observatory North Park",
+   "title": "Stephen Lynch: The Me Tour",
+   "date": "2026-12-11",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/stephen-lynch-the-me-tour-san-diego-california-12-11-2026/event/0B00651FB1C462B3",
+   "type": "arts"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Magenta Wave, Sleeping with Socks On",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6a57beb59b5a8c00013d7fc4",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "SOMA",
+   "title": "Interpol",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://www.somasandiego.com/event/interpol/",
+   "type": "concert"
+  },
+  {
+   "venue": "Viejas Arena",
+   "title": "San Diego State Aztecs Mens Basketball vs. Montana State Men's Basketball",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/san-diego-state-aztecs-mens-basketball-san-diego-california-12-11-2026/event/0A00654CC5057BE6",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "YouTube"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-08T20:59:21.857Z",
+    "from": 14
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Yung Gravy: The Joyrider Tour",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/yung-gravy-the-joyrider-tour-san-diego-california-12-11-2026/event/0A00651408900DBF",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:40:47.147Z",
+    "from": 43.75
+   }
+  },
+  {
+   "venue": "Voodoo Room",
+   "title": "Niko Rubio: late night swim in california tour",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/niko-rubio-late-night-swim-in-san-diego-california-12-11-2026/event/0A0065326CA32BD5",
+   "type": "concert",
+   "tickets": {
+    "box": 16,
+    "resale": 1,
+    "checked": "2026-12-10T00:40:50.205Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Randy Lubas",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/randy-lubas-temecula-california-12-11-2026/event/0A00652BE411E79C",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 83,
+    "resale": 0,
+    "checked": "2026-12-10T00:40:53.348Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "The Sound",
+   "title": "The String Cheese Incident: Just Keep Spinning Tour",
+   "date": "2026-12-11",
+   "time": "19:15:00",
+   "url": "https://www.ticketmaster.com/the-string-cheese-incident-just-keep-del-mar-california-12-11-2026/event/0A00650694017D99",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:41:13.433Z",
+    "from": 72.65
+   }
+  },
+  {
+   "venue": "The Rady Shell",
+   "title": "Sleepless in Seattle in Concert",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://www.theshell.org/performances/sleepless-in-seattle/",
+   "type": "concert"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "A Day in the 80’s",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://www.humphreysbackstagelive.com/event/a-day-in-the-80s/2026-12-11/",
+   "type": "concert"
+  },
+  {
+   "venue": "SOMA",
+   "title": "Interpol",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/interpol-san-diego-california-12-11-2026/event/0A006550C6E493B7",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 50,
+    "checked": "2026-12-10T00:41:16.172Z",
+    "from": 118
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Justin Willman: One For The Ages Tour!",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/justin-willman-one-for-the-ages-temecula-california-12-11-2026/event/0A00655D9083337C",
+   "type": "arts"
+  },
+  {
+   "venue": "Casbah",
+   "title": "Swervedriver - 21+",
+   "date": "2026-12-11",
+   "time": "20:30:00",
+   "url": "https://www.casbahmusic.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "The Jayhawks - Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks w/ Mary Gauthier",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/the-jayhawks-sanctuary-belly-up-tickets/14204024",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T00:09:01.941Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Randy Lubas",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/randy-lubas-temecula-california-12-11-2026/event/0A00652BE414E79F",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 54,
+    "resale": 0,
+    "checked": "2026-12-10T00:41:38.961Z",
+    "from": 25
+   }
   }
  ]
 }
