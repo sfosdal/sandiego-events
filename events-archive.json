@@ -6737,6 +6737,288 @@
     "checked": "2026-12-10T00:41:38.961Z",
     "from": 25
    }
+  },
+  {
+   "venue": "Belly Up",
+   "title": "The FABBA Show - Tribute to Abba",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://bellyup.com/calendar/14219394/the-fabba-disco-christmas-show-w-it-s-britney-beep",
+   "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "Private Event",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://musicboxsd.com/event/14935503/closed-for-private-event/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-12",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-12-2026/event/0A006529A2FC7BA5",
+   "tickets": {
+    "box": 11890,
+    "resale": 0,
+    "checked": "2026-12-10T01:41:07.529Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "The Che Cafe Collective",
+   "title": "Buster's X-Mas Toy Drive",
+   "date": "2026-12-12",
+   "time": "16:30",
+   "url": "https://dice.fm/event/6afdf3801ffc530001ba1c46",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Michele Lundeen",
+   "date": "2026-12-12",
+   "time": "17:00",
+   "url": "https://www.humphreysbackstagelive.com/event/michele-lundeen-55-2024-07-29/2026-12-12/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-12",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-12",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rady Shell",
+   "title": "Home Alone 2: Lost in New York – Live In Concert",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://www.theshell.org/performances/home-alone-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Quartyard",
+   "title": "HARBOUR, The Silkies",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6a34303e72c1a700014bb970",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "The Magnolia",
+   "title": "SDGMC -  Jingle Travelog: Holidays Around The World",
+   "date": "2026-12-12",
+   "time": "18:00:00",
+   "url": "https://www.universe.com/events/jingle-travelog-holidays-around-the-world-tickets-DCTFB5",
+   "type": "concert"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Death Cab For Karaoke | live band karaoke!",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ac92f5786507f00015f0f2d",
+   "type": "concert"
+  },
+  {
+   "venue": "The Magnolia",
+   "title": "Jingle- Travelog: Holidays Around The World",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.universe.com/events/jingle-travelog-holidays-around-the-world-tickets-DCTFB5?ref=ticketmaster"
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Randy Lubas",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/randy-lubas-temecula-california-12-12-2026/event/0A00652BE417E7A1",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 86,
+    "resale": 0,
+    "checked": "2026-12-10T01:41:11.947Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "Voodoo Room",
+   "title": "22gfay",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/22gfay-san-diego-california-12-12-2026/event/0A006548C933959E",
+   "type": "concert",
+   "tickets": {
+    "box": 50,
+    "resale": 0,
+    "checked": "2026-12-10T01:41:09.883Z",
+    "from": 30
+   }
+  },
+  {
+   "venue": "The Sound",
+   "title": "The String Cheese Incident: Just Keep Spinning Tour",
+   "date": "2026-12-12",
+   "time": "19:15:00",
+   "url": "https://www.ticketmaster.com/the-string-cheese-incident-just-keep-del-mar-california-12-12-2026/event/0A00650693CC7D45",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:41:32.196Z",
+    "from": 72.65
+   }
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Jo Koy: Koy Meets World Tour",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/jo-koy-koy-meets-world-tour-san-diego-california-12-12-2026/event/0A0064E1C9A09DFD",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-07T01:26:06.549Z",
+    "from": 175.8
+   }
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Groove Squad",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://www.humphreysbackstagelive.com/event/groove-squad-21/2026-12-12/",
+   "type": "arts"
+  },
+  {
+   "venue": "Viejas Arena",
+   "title": "Triumph: The Rock & Roll Machine Reloaded Tour",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/triumph-the-rock-roll-machine-reloaded-san-diego-california-12-12-2026/event/0A00651491A77BA0",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-31T05:10:35.216Z"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "Comedy Bang! Bang! Ground Beefing Tour 2026",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/comedy-bang-bang-ground-beefing-tour-san-diego-california-12-12-2026/event/0A006531CF6ACD94",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-08T21:52:19.205Z",
+    "from": 76.7
+   }
+  },
+  {
+   "venue": "The Observatory North Park",
+   "title": "Emo Night Brooklyn - 18+ W/ Valid ID",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/emo-night-brooklyn-18-w-valid-san-diego-california-12-12-2026/event/0B00655EC7F5950B",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 905,
+    "resale": 0,
+    "checked": "2026-12-10T01:42:35.003Z",
+    "from": 11
+   }
+  },
+  {
+   "venue": "Belly Up",
+   "title": "The FABBA Disco Christmas show w/ It's Britney Beep",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-fabba-disco-christmas-show-belly-up-tickets/14219394",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-12T00:11:27.485Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Ruco & Elaine Christmas Live ",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/ruco-elaine-christmas-live-temecula-california-12-12-2026/event/0A00655AA3045238",
+   "type": "concert"
+  },
+  {
+   "venue": "Casbah",
+   "title": "RAMONES X, Living Eyes",
+   "date": "2026-12-12",
+   "time": "20:30",
+   "url": "https://wl.seetickets.us/event/ramones-x-living-eyes/705022?afflky=Casbah",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Cumbiatron - The Cumbia Rave (21+ w/ ID)",
+   "date": "2026-12-12",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/cumbiatron-the-cumbia-rave-21-w-san-diego-california-12-12-2026/event/0A0065641762E116",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:43:15.353Z",
+    "from": 21
+   }
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Randy Lubas",
+   "date": "2026-12-12",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/randy-lubas-temecula-california-12-12-2026/event/0A00652BE419E7A4",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 90,
+    "resale": 0,
+    "checked": "2026-12-10T01:43:19.285Z",
+    "from": 25
+   }
   }
  ]
 }
