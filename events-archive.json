@@ -7019,6 +7019,134 @@
     "checked": "2026-12-10T01:43:19.285Z",
     "from": 25
    }
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Magnolia",
+   "title": "SDGMC -  Jingle Travelog: Holidays Around The World",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.universe.com/events/jingle-travelog-holidays-around-the-world-tickets-DCTFB5",
+   "type": "concert"
+  },
+  {
+   "venue": "The Magnolia",
+   "title": "Jingle- Travelog: Holidays Around The World",
+   "date": "2026-12-13",
+   "time": "15:00:00",
+   "url": "https://www.universe.com/events/jingle-travelog-holidays-around-the-world-tickets-DCTFB5?ref=ticketmaster"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-13",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-13-2026/event/0A006529A2FF7BB2",
+   "tickets": {
+    "box": 12431,
+    "resale": 0,
+    "checked": "2026-12-10T02:05:14.551Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-13",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-13",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Kevin Flournoy",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "url": "https://www.humphreysbackstagelive.com/event/kevin-flournoy/",
+   "type": "concert"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Alyce Aylin, The Mailroom, Wick Hauser",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6afcbad15eb4140001a3c26a",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "The Bobby Lees, MUTTLEE, Doc Hammer",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-bobby-lees-muttlee-doc-belly-up-tickets/14907153",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:16:05.746Z",
+    "from": 32.55
+   }
+  },
+  {
+   "venue": "SOMA",
+   "title": "Trippie Redd - The NDA Tour",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/trippie-redd-the-nda-tour-san-diego-california-12-13-2026/event/0A00653697207F71",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 77,
+    "checked": "2026-12-10T02:05:17.222Z",
+    "from": 95
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Music Box",
+   "title": "The Linda Lindas - pres by Alt 94.9's December 2 Remember w/ Kid Sistr",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-linda-lindas-music-box-tickets/15053543",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:16:07.497Z",
+    "from": 35.3
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "Evil Island, Antioch Arrow, Lord Friday the 13th (21+)",
+   "date": "2026-12-13",
+   "time": "20:30:00",
+   "url": "https://www.casbahmusic.com/",
+   "type": "concert"
   }
  ]
 }
