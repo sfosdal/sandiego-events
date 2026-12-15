@@ -7147,6 +7147,51 @@
    "time": "20:30:00",
    "url": "https://www.casbahmusic.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "The Heeters, Hailey Marea",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6aba88a1bd5fc40001d90eb0",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Voodoo Room",
+   "title": "Bryan Andrews",
+   "date": "2026-12-14",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/bryan-andrews-san-diego-california-12-14-2026/event/0A0064E61FEF1890",
+   "type": "concert",
+   "tickets": {
+    "box": 3,
+    "resale": 29,
+    "checked": "2026-12-10T02:30:44.155Z",
+    "from": 22
+   }
+  },
+  {
+   "venue": "Belly Up",
+   "title": "David Benoit - Christmas Tribute To Charlie Brown ft Special Guest Courtney Fortune w/ Jimmy Patton",
+   "date": "2026-12-14",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/david-benoit-christmas-belly-up-tickets/14276134",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-14T00:08:54.858Z",
+    "from": 49.8
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "Golden Lion, A Lens To The Sun, Suzie’s Casket",
+   "date": "2026-12-14",
+   "time": "20:30",
+   "url": "https://wl.seetickets.us/event/golden-lion-a-lens-to-the-sun-suzies-casket/707666?afflky=Casbah",
+   "type": "concert"
   }
  ]
 }
