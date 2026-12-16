@@ -7192,6 +7192,106 @@
    "time": "20:30",
    "url": "https://wl.seetickets.us/event/golden-lion-a-lens-to-the-sun-suzies-casket/707666?afflky=Casbah",
    "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-15",
+   "time": "16:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-15",
+   "time": "16:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Jacobs Music Center",
+   "title": "Nutcracker! “Magical Christmas Ballet”",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://www.sandiegosymphony.org/performances/nutcracker-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Fight Naked, Crawl Space Junior, Mothafunka",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6aff75e54163d60001bf7bd1",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Amigo The Devil",
+   "date": "2026-12-15",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/amigo-the-devil-san-diego-california-12-15-2026/event/0A00655071143303",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:09:32.296Z",
+    "from": 39.25
+   }
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-15",
+   "time": "19:30:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-15",
+   "time": "19:30:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Viejas Arena",
+   "title": "Tyla - The A*POP World Tour",
+   "date": "2026-12-15",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-san-diego-california-12-15-2026/event/0A0064EB1FC27EA4",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:32:57.171Z",
+    "from": 35.7
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Music Box",
+   "title": "feeble little horse - bitknot tour w/ MOP",
+   "date": "2026-12-15",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/feeble-little-horse-music-box-tickets/14936783",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:42:42.517Z",
+    "from": 35.3
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "Toy Drive: Authentic Sellout, The Reckless, Stealing Automat",
+   "date": "2026-12-15",
+   "time": "20:30",
+   "url": "https://wl.seetickets.us/event/toy-drive-authentic-sellout-the-reckless-stealing-automat/711619?afflky=Casbah",
+   "type": "concert"
   }
  ]
 }
