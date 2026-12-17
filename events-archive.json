@@ -7292,6 +7292,116 @@
    "time": "20:30",
    "url": "https://wl.seetickets.us/event/toy-drive-authentic-sellout-the-reckless-stealing-automat/711619?afflky=Casbah",
    "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "Venna",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://musicboxsd.com/event/15018503/venna-north-america-tour-26-malik-w-khal-l/",
+   "type": "concert"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-16",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-16-2026/event/0A006529A3027BC2",
+   "tickets": {
+    "box": 12789,
+    "resale": 0,
+    "checked": "2026-12-15T07:14:19.240Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-16",
+   "time": "16:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Pilates Pop-Up at Holiday Wonderland with Activate House",
+   "date": "2026-12-16",
+   "time": "16:30:00",
+   "url": "https://www.ticketmaster.com/holiday-pilates-popup-at-holiday-wonderland-san-diego-california-12-16-2026/event/0A00657EE6D0A2B9",
+   "tickets": {
+    "box": 37,
+    "resale": 0,
+    "checked": "2026-12-16T01:15:57.470Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Anthony Cullins",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "url": "https://www.humphreysbackstagelive.com/event/anthony-cullins/",
+   "type": "concert"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "Our Lady Of Mt. Carmel School Presents: The Glory Of Christmas",
+   "date": "2026-12-16",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/our-lady-of-mt-carmel-school-san-diego-california-12-16-2026/event/0A00655709CE3CE4",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "The Venice Christmas Show",
+   "date": "2026-12-16",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-venice-christmas-show-belly-up-tickets/14219864",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:42:53.910Z",
+    "from": 34.3
+   }
+  },
+  {
+   "venue": "Music Box",
+   "title": "Venna - North America Tour 26' Malik w/ Khal!l",
+   "date": "2026-12-16",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/venna-north-america-music-box-tickets/15018503",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:42:31.208Z",
+    "from": 32.55
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "Lion Cut & Friends, The Dimes, DJ Krys Da Cat (21+)",
+   "date": "2026-12-16",
+   "time": "20:00:00",
+   "url": "https://www.casbahmusic.com/",
+   "type": "concert"
   }
  ]
 }
