@@ -7402,6 +7402,149 @@
    "time": "20:00:00",
    "url": "https://www.casbahmusic.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "Private Event",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://musicboxsd.com/event/13996394/closed-for-private-event/",
+   "type": "concert"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-17",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-17-2026/event/0A006529A3057BCC",
+   "tickets": {
+    "box": 12812,
+    "resale": 0,
+    "checked": "2026-12-15T07:22:17.372Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-17",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-17",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Jeff Ousley’s Live Music Showcase",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "url": "https://www.humphreysbackstagelive.com/event/jeff-ousleys-live-music-showcase/2026-12-17/",
+   "type": "concert"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Dark Chisme, Twin Ritual, Disco Goth (DJ set)",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6aee56da30383e000199f803",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Voodoo Room",
+   "title": "Josie Edwards",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/josie-edwards-san-diego-california-12-17-2026/event/0A006523CC59CE76",
+   "type": "concert",
+   "tickets": {
+    "box": 83,
+    "resale": 0,
+    "checked": "2026-12-15T07:22:19.887Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Jacobs Music Center",
+   "title": "A Very Swingin' Basie Christmas",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "url": "https://www.sandiegosymphony.org/performances/basie-christmas/",
+   "type": "arts"
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Golden State Ballet Presents The Nutcracker",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/golden-state-ballet-presents-the-nutcracker-san-diego-california-12-17-2026/event/0A0064B6BEA0A3B0",
+   "type": "arts"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "Dave Koz and Friends Christmas Tour 2026",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/dave-koz-and-friends-christmas-tour-san-diego-california-12-17-2026/event/0A0064E179CA3A9A",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T16:46:17.421Z",
+    "from": 158.6
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Belly Up",
+   "title": "The Milk Carton Kids - Lost Cause Lover Fool Holiday Tour w/ Rosi Golan",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-milk-carton-kids-belly-up-tickets/14311904",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T06:43:01.843Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Tyler Henry - The Hollywood Medium: An Evening of Hope and Healing",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/tyler-henry-the-hollywood-medium-an-temecula-california-12-17-2026/event/0A0064EA9C497630"
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Shang Forbes",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/shang-forbes-temecula-california-12-17-2026/event/0A006549E086C537",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 87,
+    "resale": 0,
+    "checked": "2026-12-15T07:23:22.867Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "Casbah",
+   "title": "Borg, Los Paisanos, Midnight Strangers",
+   "date": "2026-12-17",
+   "time": "20:30",
+   "url": "https://wl.seetickets.us/event/borg-los-paisanos-midnight-strangers/712596?afflky=Casbah",
+   "type": "concert"
   }
  ]
 }
