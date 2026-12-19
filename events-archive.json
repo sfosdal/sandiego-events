@@ -7545,6 +7545,189 @@
    "time": "20:30",
    "url": "https://wl.seetickets.us/event/borg-los-paisanos-midnight-strangers/712596?afflky=Casbah",
    "type": "concert"
+  },
+  {
+   "venue": "Music Box",
+   "title": "Kompany",
+   "date": "2026-12-18",
+   "time": "",
+   "url": "https://musicboxsd.com/event/14376214/kompany-in-the-round-presents-acquisition-socal-w-beastboi-and-careless-castle/",
+   "type": "concert"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-18",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-18-2026/event/0A006529A3087BD5",
+   "tickets": {
+    "box": 12774,
+    "resale": 0,
+    "checked": "2026-12-15T07:29:36.131Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Manzanita Blues Band",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "url": "https://www.humphreysbackstagelive.com/event/manzanita-blues-band/2026-12-18/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-18",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-18",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "BETAMAXX Happy Hour",
+   "date": "2026-12-18",
+   "time": "17:30:00",
+   "url": "https://www.ticketweb.com/event/betamaxx-happy-hour-belly-up-tickets/14328624",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:43:17.716Z",
+    "from": 17.8
+   }
+  },
+  {
+   "venue": "The Observatory North Park",
+   "title": "The Vandals",
+   "date": "2026-12-18",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/the-vandals-san-diego-california-12-18-2026/event/0B006542ABCE66DA",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:29:56.367Z",
+    "from": 39.3
+   }
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Willi Carlisle - The Universal Bubba Tour",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6a4e9d6b047028000138d236",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "Matt McCusker: The Healing Frequency Tour",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/matt-mccusker-the-healing-frequency-tour-san-diego-california-12-18-2026/event/0A0064CFBF758BB3",
+   "type": "arts"
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Shang Forbes",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/shang-forbes-temecula-california-12-18-2026/event/0A006549E089C540",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 85,
+    "resale": 0,
+    "checked": "2026-12-15T07:30:18.898Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "Jacobs Music Center",
+   "title": "Anthony Jeselnik: Wrath of Man",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "url": "https://www.sandiegosymphony.org/performances/anthony-jeselnik/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rady Shell",
+   "title": "Noel Noel",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "url": "https://www.theshell.org/performances/noel-noel-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Golden State Ballet Presents The Nutcracker",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/golden-state-ballet-presents-the-nutcracker-san-diego-california-12-18-2026/event/0A0064B6BEA5A3B8",
+   "type": "arts"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "FMera",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.humphreysbackstagelive.com/event/fmera/2026-12-18/",
+   "type": "arts"
+  },
+  {
+   "venue": "Casbah",
+   "title": "Ziggy Shuffledust and the Spiders from Mars",
+   "date": "2026-12-18",
+   "time": "20:30",
+   "url": "https://wl.seetickets.us/event/ziggy-shuffledust-and-the-spiders-from-mars/709417?afflky=Casbah",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Punchis! Punchis! Banda Rave (18+ w/ID)",
+   "date": "2026-12-18",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/punchis-punchis-banda-rave-18-wid-san-diego-california-12-18-2026/event/0A00655E865536D1",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Gin Blossoms",
+   "date": "2026-12-18",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/gin-blossoms-belly-up-tickets/14262904",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:17:45.802Z",
+    "from": 99.05
+   }
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Shang Forbes",
+   "date": "2026-12-18",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/shang-forbes-temecula-california-12-18-2026/event/0A006549E08EC545",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 89,
+    "resale": 0,
+    "checked": "2026-12-15T07:31:01.755Z",
+    "from": 25
+   }
   }
  ]
 }
