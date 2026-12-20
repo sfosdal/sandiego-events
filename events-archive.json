@@ -7728,6 +7728,252 @@
     "checked": "2026-12-15T07:31:01.755Z",
     "from": 25
    }
+  },
+  {
+   "venue": "Music Box",
+   "title": "Sijal X Heliy0m",
+   "date": "2026-12-19",
+   "time": "",
+   "url": "https://musicboxsd.com/event/14334694/sijal-x-heliy0m/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rady Shell",
+   "title": "Fit Yoga at The Rady Shell",
+   "date": "2026-12-19",
+   "time": "09:30",
+   "url": "https://www.theshell.org/performances/fit-yoga-at-the-shell-1219/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Magnolia",
+   "title": "The Nutcracker - San Diego's Favorite Holiday Tradition",
+   "date": "2026-12-19",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/the-nutcracker-san-diegos-favorite-holiday-el-cajon-california-12-19-2026/event/0B00651FD9078753",
+   "type": "arts"
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Golden State Ballet Presents The Nutcracker",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/golden-state-ballet-presents-the-nutcracker-san-diego-california-12-19-2026/event/0A0064B6BEAEA3C4",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-19",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-19-2026/event/0A006529A30B7BE2",
+   "tickets": {
+    "box": 11682,
+    "resale": 0,
+    "checked": "2026-12-18T22:26:37.569Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "The Magnolia",
+   "title": "The Nutcracker - San Diego's Favorite Holiday Tradition",
+   "date": "2026-12-19",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/the-nutcracker-san-diegos-favorite-holiday-el-cajon-california-12-19-2026/event/0B00651FD902874D",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-18T22:26:57.730Z",
+    "from": 97.79
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "The Reflectors",
+   "date": "2026-12-19",
+   "time": "17:00",
+   "url": "https://www.humphreysbackstagelive.com/event/the-reflectors-32/2026-12-19/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-19",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-19",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rady Shell",
+   "title": "Noel Noel",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "url": "https://www.theshell.org/performances/noel-noel-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Arena",
+   "title": "San Diego Gulls vs. Coachella Valley Firebirds",
+   "date": "2026-12-19",
+   "time": "18:00:00",
+   "url": "https://www.pechangaarenasd.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Well Well Well, Moans, Bruin",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ad925c57450280001f55aa6",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Shang Forbes",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/shang-forbes-temecula-california-12-19-2026/event/0A006549E091C54A",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 65,
+    "resale": 0,
+    "checked": "2026-12-18T22:26:59.493Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Golden State Ballet Presents The Nutcracker",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/golden-state-ballet-presents-the-nutcracker-san-diego-california-12-19-2026/event/0A0064B6BEAAA3BC",
+   "type": "arts"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "An Irish Christmas",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/an-irish-christmas-san-diego-california-12-19-2026/event/0A0064D7C0A97CF4",
+   "type": "concert"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Totally 80’s",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://www.humphreysbackstagelive.com/event/totally-80s-2/2026-12-19/",
+   "type": "arts"
+  },
+  {
+   "venue": "SOMA",
+   "title": "Faetooth & Glixen",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/faetooth-glixen-san-diego-california-12-19-2026/event/0A0065410E3DD88C",
+   "type": "concert",
+   "tickets": {
+    "box": 247,
+    "resale": 3,
+    "checked": "2026-12-18T22:27:42.184Z",
+    "from": 18.75
+   }
+  },
+  {
+   "venue": "The Sound",
+   "title": "nimino: keep me awake tour w/ Massane",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/nimino-keep-me-awake-tour-w-del-mar-california-12-19-2026/event/0A0064C49E4767BD",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-18T22:28:02.360Z",
+    "from": 71.55
+   }
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Freestyle x Gigi De Lana",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/freestyle-x-gigi-de-lana-temecula-california-12-19-2026/event/0A00655DD78A7C4A",
+   "type": "concert"
+  },
+  {
+   "venue": "Casbah",
+   "title": "Emo Nite",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "url": "https://wl.seetickets.us/event/emo-nite/712075?afflky=Casbah",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Punchis! Punchis! Banda Rave (18+ w/ID)",
+   "date": "2026-12-19",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/punchis-punchis-banda-rave-18-wid-san-diego-california-12-19-2026/event/0A00655E933C4B3A",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Gin Blossoms, Honeygirl",
+   "date": "2026-12-19",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/gin-blossoms-honeygirl-belly-up-tickets/14262924",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T20:11:05.321Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Pechanga Resort Casino",
+   "title": "Shang Forbes",
+   "date": "2026-12-19",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/shang-forbes-temecula-california-12-19-2026/event/0A006549E095C555",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 67,
+    "resale": 0,
+    "checked": "2026-12-18T22:28:44.276Z",
+    "from": 25
+   }
   }
  ]
 }
