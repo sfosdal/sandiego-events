@@ -7974,6 +7974,158 @@
     "checked": "2026-12-18T22:28:44.276Z",
     "from": 25
    }
+  },
+  {
+   "venue": "Music Box",
+   "title": "Dyego",
+   "date": "2026-12-20",
+   "time": "",
+   "url": "https://musicboxsd.com/event/15053603/dyego-holiday-show-and-toy-drive-w-blunites-and-the-sols/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Magnolia",
+   "title": "The Nutcracker - San Diego's Favorite Holiday Tradition",
+   "date": "2026-12-20",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/the-nutcracker-san-diegos-favorite-holiday-el-cajon-california-12-20-2026/event/0B00651FD90C8759",
+   "type": "arts"
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Golden State Ballet Presents The Nutcracker",
+   "date": "2026-12-20",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/golden-state-ballet-presents-the-nutcracker-san-diego-california-12-20-2026/event/0A0064B6BEB8A3D7",
+   "type": "arts"
+  },
+  {
+   "venue": "Petco Park",
+   "title": "Holiday Wonderland at Petco Park",
+   "date": "2026-12-20",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/holiday-wonderland-at-petco-park-san-diego-california-12-20-2026/event/0A006529A30E7BEA",
+   "tickets": {
+    "box": 11101,
+    "resale": 0,
+    "checked": "2026-12-20T20:37:24.537Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "The Rady Shell",
+   "title": "Noel Noel",
+   "date": "2026-12-20",
+   "time": "16:30",
+   "url": "https://www.theshell.org/performances/noel-noel-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Casbah",
+   "title": "El Vez y Los Centuries, The Film Company",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "url": "https://wl.seetickets.us/event/el-vez-y-los-centuries-the-film-company/708069?afflky=Casbah",
+   "type": "concert"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas (Touring)",
+   "date": "2026-12-20",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Old Globe",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-20",
+   "time": "17:00:00",
+   "url": "https://www.theoldglobe.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "San Diego Civic Theatre",
+   "title": "Golden State Ballet Presents The Nutcracker",
+   "date": "2026-12-20",
+   "time": "17:30:00",
+   "url": "https://www.ticketmaster.com/golden-state-ballet-presents-the-nutcracker-san-diego-california-12-20-2026/event/0A0064B6BEB3A3D3",
+   "type": "arts"
+  },
+  {
+   "venue": "Humphreys Backstage Live",
+   "title": "Smooth Operator – Tribute to Sade",
+   "date": "2026-12-20",
+   "time": "18:00",
+   "url": "https://www.humphreysbackstagelive.com/event/smooth-operator-tribute-to-sade-2/2026-12-20/",
+   "type": "concert"
+  },
+  {
+   "venue": "Viejas Arena",
+   "title": "Pentatonix: Christmas in the City Tour ",
+   "date": "2026-12-20",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-san-diego-california-12-20-2026/event/0A0064FA21D5253A",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T20:38:04.691Z",
+    "from": 36.3
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Soda Bar",
+   "title": "Milk & Bone, Chloe Saavedra",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6a8dacc046e2570001de3d92",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Balboa Theatre",
+   "title": "Love Actually Live in Concert",
+   "date": "2026-12-20",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/love-actually-live-in-concert-san-diego-california-12-20-2026/event/0A0064DA782332DC",
+   "type": "movie",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T20:38:24.948Z",
+    "from": 95.4
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Music Box",
+   "title": "Dyego - Holiday Show and Toy Drive w/ BluNites and The Sols",
+   "date": "2026-12-20",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/dyego-holiday-show-music-box-tickets/15053603",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T03:47:25.496Z",
+    "from": 29.55
+   }
+  },
+  {
+   "venue": "Belly Up",
+   "title": "Daring Greatly and Friends w/ Patch & Maggi",
+   "date": "2026-12-20",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/daring-greatly-and-friends-w-belly-up-tickets/14291494",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T20:09:10.213Z"
+   },
+   "soldOut": true
   }
  ]
 }
